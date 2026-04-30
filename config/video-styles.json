@@ -1,0 +1,39 @@
+{
+  "stable-talk": {
+    "label": "Stable talking-head",
+    "description": "One consistent front-facing Mama Sage clip looped to the full narration, then lip-synced with LatentSync.",
+    "sceneCount": 1,
+    "clipSeconds": 10,
+    "lipsyncModel": "fal-ai/latentsync",
+    "outputSuffix": "stable-talk",
+    "scenePrompts": [
+      "Mama Sage faces the camera on a natural home herbal garden porch. Medium shot, head and torso visible, hands calm near her lap or chest. She speaks gently with subtle blinking, breathing and tiny hand shifts. No object handling."
+    ],
+    "motionPrompt": "Vertical 9:16 realistic phone-shot creator video. The same older herbalist woman talks calmly to camera. Only subtle natural gestures: blinking, breathing, tiny head nods and minimal hand shifts. Keep identity, hair, clothing, hands and background stable. No scene change, no extra people, no text, no watermark."
+  },
+  "dynamic-demonstration": {
+    "label": "Dynamic object demonstration",
+    "description": "Two or three consistent shots with Mama Sage gently presenting relevant objects, avoiding risky hand manipulation and then lip-synced with LatentSync.",
+    "sceneCount": 3,
+    "clipSeconds": 10,
+    "lipsyncModel": "fal-ai/latentsync",
+    "outputSuffix": "dynamic-demo",
+    "scenePrompts": [
+      "Front medium shot. Mama Sage speaks to camera on the same porch, hands relaxed at chest height, relevant remedy ingredients visible on a small table beside her but not in her hands.",
+      "Slightly wider same-location shot. Mama Sage gently indicates the table with an open palm while keeping fingers relaxed and separated. Ingredients stay still. No pouring, cutting, stirring or gripping.",
+      "Closer portrait shot. Mama Sage returns to direct eye contact, calm expression, hands loosely clasped. The same background, outfit, hair and subtle United States flag detail remain consistent."
+    ],
+    "motionPrompt": "Vertical 9:16 realistic phone-shot creator video. The same Mama Sage character remains visually identical across shots: same face, gray afro with lighter curl, warm dark-brown skin, earrings, blouse and apron. Simple safe gestures only: open-palm indication, small nods, gentle breathing, relaxed hands. If objects are visible, they remain on the table and are not manipulated. Preserve realistic hands: five fingers, no fused fingers, no extra fingers, no warped wrists. Keep background coherent, no object melting, no scene morphing, no text, no watermark."
+  },
+  "director-cut": {
+    "label": "Director cut",
+    "description": "A more dynamic visual direction style. The generator chooses close, medium, detail and closing shots from the script while preserving absolute character consistency.",
+    "sceneCount": 4,
+    "clipSeconds": 10,
+    "lipsyncModel": "fal-ai/latentsync",
+    "outputSuffix": "director-cut",
+    "directorMode": true,
+    "durationWeights": [0.24, 0.26, 0.24, 0.26],
+    "motionPrompt": "Vertical 9:16 realistic phone-shot creator video, natural handheld social media style. Mama Sage must remain the exact same person across every shot: same older woman, same warm dark-brown skin, same natural gray afro with the lighter curl, same earrings, same patterned blouse and green apron, same calm grandmother presence. Use more dynamic visual direction with controlled cuts: close portrait, medium table shot, safe ingredient detail, and final direct-to-camera close. Gestures must be simple and safe: open palm, relaxed pointing near objects, hands clasped, tiny nods, blinking and breathing. Do not show cutting, pouring, stirring, squeezing, gripping wet objects, or fingers wrapping tightly around small items. Objects may sit on the table as still props. Keep hands anatomically correct with five fingers, no fused fingers, no extra fingers, no melted wrists. Keep the background consistent: same rustic porch/kitchen-garden, warm natural light, subtle United States flag detail in the background. No scene morphing, no identity drift, no extra people, no text, no watermark."
+  }
+}

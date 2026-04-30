@@ -1,0 +1,25 @@
+{
+  "name": "mama-sage-avatar-video",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "video": "node src/cli.js generate",
+    "generate": "node src/cli.js generate",
+    "estimate": "node src/cli.js estimate",
+    "storyboard": "node src/cli.js storyboard",
+    "generate-scenes": "node src/cli.js generate-scenes"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.10.0",
+    "@remotion/bundler": "^4.0.454",
+    "@remotion/cli": "^4.0.454",
+    "@remotion/renderer": "^4.0.454",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.454"
+  }
+}

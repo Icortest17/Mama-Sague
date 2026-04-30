@@ -1,0 +1,47 @@
+# scene-001.png
+Use case: illustration-story
+Asset type: vertical video keyframe, 9:16.
+Primary request: create scene 1 of 4 for this narration: "Before you go to sleep tonight, do this one thing. Take 7 to 9 fresh spearmint leaves and boil them in one cup of water."
+Subject: Mama Sage, the exact same older woman from the attached reference image: warm dark-brown skin, rounded kind face, expressive brown eyes, voluminous natural gray afro with a distinctive lighter curl near the forehead, small earrings, patterned brown blouse, muted green apron, gentle grandmother presence. Preserve her facial identity, age, hair shape, skin tone, wardrobe feeling, and body type across every scene.
+Scene/backdrop: choose a concrete environment that supports the narration, with visible depth and practical objects, not a generic studio background.
+Style/medium: photorealistic cinematic still frame, polished premium social video keyframe, detailed real skin, fabric, hands, herbs, steam, and environment; not cartoon, not painterly.
+Composition/framing: vertical portrait frame, waist-up or medium shot unless the scene clearly needs a close-up; leave clean headroom and avoid cropping fingers.
+Lighting/mood: warm, compassionate, dramatic but believable lighting.
+Constraints: same exact character identity in every image, same hair and face, natural hands visible when useful, no subtitles, no text, no watermark, no logo, no distorted hands, no extra characters unless the narration requires them.
+Avoid: changing ethnicity, changing hairstyle, changing face shape, younger appearance, uncanny face, melted fingers, warped jewelry, low-resolution texture, over-smoothed plastic skin, illustration/comic look.
+
+# scene-002.png
+Use case: illustration-story
+Asset type: vertical video keyframe, 9:16.
+Primary request: create scene 2 of 4 for this narration: "Cover it, let it rest for 10 minutes, and drink it warm before bed."
+Subject: Mama Sage, the exact same older woman from the attached reference image: warm dark-brown skin, rounded kind face, expressive brown eyes, voluminous natural gray afro with a distinctive lighter curl near the forehead, small earrings, patterned brown blouse, muted green apron, gentle grandmother presence. Preserve her facial identity, age, hair shape, skin tone, wardrobe feeling, and body type across every scene.
+Scene/backdrop: choose a concrete environment that supports the narration, with visible depth and practical objects, not a generic studio background.
+Style/medium: photorealistic cinematic still frame, polished premium social video keyframe, detailed real skin, fabric, hands, herbs, steam, and environment; not cartoon, not painterly.
+Composition/framing: vertical portrait frame, waist-up or medium shot unless the scene clearly needs a close-up; leave clean headroom and avoid cropping fingers.
+Lighting/mood: warm, compassionate, dramatic but believable lighting.
+Constraints: same exact character identity in every image, same hair and face, natural hands visible when useful, no subtitles, no text, no watermark, no logo, no distorted hands, no extra characters unless the narration requires them.
+Avoid: changing ethnicity, changing hairstyle, changing face shape, younger appearance, uncanny face, melted fingers, warped jewelry, low-resolution texture, over-smoothed plastic skin, illustration/comic look.
+
+# scene-003.png
+Use case: illustration-story
+Asset type: vertical video keyframe, 9:16.
+Primary request: create scene 3 of 4 for this narration: "This will calm your nervous system, ease stomach pain, fight parasites, and help you fall asleep deeply. My grandmother made this for every woman in our family."
+Subject: Mama Sage, the exact same older woman from the attached reference image: warm dark-brown skin, rounded kind face, expressive brown eyes, voluminous natural gray afro with a distinctive lighter curl near the forehead, small earrings, patterned brown blouse, muted green apron, gentle grandmother presence. Preserve her facial identity, age, hair shape, skin tone, wardrobe feeling, and body type across every scene.
+Scene/backdrop: choose a concrete environment that supports the narration, with visible depth and practical objects, not a generic studio background.
+Style/medium: photorealistic cinematic still frame, polished premium social video keyframe, detailed real skin, fabric, hands, herbs, steam, and environment; not cartoon, not painterly.
+Composition/framing: vertical portrait frame, waist-up or medium shot unless the scene clearly needs a close-up; leave clean headroom and avoid cropping fingers.
+Lighting/mood: warm, compassionate, dramatic but believable lighting.
+Constraints: same exact character identity in every image, same hair and face, natural hands visible when useful, no subtitles, no text, no watermark, no logo, no distorted hands, no extra characters unless the narration requires them.
+Avoid: changing ethnicity, changing hairstyle, changing face shape, younger appearance, uncanny face, melted fingers, warped jewelry, low-resolution texture, over-smoothed plastic skin, illustration/comic look.
+
+# scene-004.png
+Use case: illustration-story
+Asset type: vertical video keyframe, 9:16.
+Primary request: create scene 4 of 4 for this narration: "You will feel the difference by morning. Follow me and comment YES if you want more remedies like this."
+Subject: Mama Sage, the exact same older woman from the attached reference image: warm dark-brown skin, rounded kind face, expressive brown eyes, voluminous natural gray afro with a distinctive lighter curl near the forehead, small earrings, patterned brown blouse, muted green apron, gentle grandmother presence. Preserve her facial identity, age, hair shape, skin tone, wardrobe feeling, and body type across every scene.
+Scene/backdrop: choose a concrete environment that supports the narration, with visible depth and practical objects, not a generic studio background.
+Style/medium: photorealistic cinematic still frame, polished premium social video keyframe, detailed real skin, fabric, hands, herbs, steam, and environment; not cartoon, not painterly.
+Composition/framing: vertical portrait frame, waist-up or medium shot unless the scene clearly needs a close-up; leave clean headroom and avoid cropping fingers.
+Lighting/mood: warm, compassionate, dramatic but believable lighting.
+Constraints: same exact character identity in every image, same hair and face, natural hands visible when useful, no subtitles, no text, no watermark, no logo, no distorted hands, no extra characters unless the narration requires them.
+Avoid: changing ethnicity, changing hairstyle, changing face shape, younger appearance, uncanny face, melted fingers, warped jewelry, low-resolution texture, over-smoothed plastic skin, illustration/comic look.

@@ -1,0 +1,26 @@
+{
+  "name": "Mama Sage",
+  "tagline": "Ancient Remedies. Real Healing.",
+  "defaultAvatar": "assets/mama-sage-base.jpeg",
+  "defaultOutputDir": "outputs",
+  "videoSize": "1080x1920",
+  "voiceId": "Y6VFMRVOvGuC66a0L0W5",
+  "voicePreset": "mama_celestine",
+  "subtitleStyle": {
+    "font": "Georgia",
+    "fontSize": 64,
+    "primaryColor": "&HF4EDD8&",
+    "outlineColor": "&H1A2E4A&",
+    "backColor": "&H000000&",
+    "outline": 4,
+    "shadow": 1,
+    "marginV": 132
+  },
+  "brandColors": {
+    "forest": "#1C3A1E",
+    "terracotta": "#B5541A",
+    "honey": "#C8922A",
+    "parchment": "#F4EDD8",
+    "earth": "#4A2E1A"
+  }
+}

@@ -1,0 +1,18 @@
+﻿== Remote ==
+
+== Status before add ==
+
+== Status staged ==
+
+== Log ==
+
+== Push ==
+fatal: detected dubious ownership in repository at 'C:/Users/icort/Desktop/Isaac/Telkora/Appss/Mama Sage/Mama-Sage'
+'C:/Users/icort/Desktop/Isaac/Telkora/Appss/Mama Sage/Mama-Sage/.git' is owned by:
+	Isaac/CodexSandboxOffline (S-1-5-21-3082485595-3521193651-2092803802-1005)
+but the current user is:
+	ISAAC/icort (S-1-5-21-3082485595-3521193651-2092803802-1001)
+To add an exception for this directory, call:
+System.Management.Automation.RemoteException
+	git config --global --add safe.directory 'C:/Users/icort/Desktop/Isaac/Telkora/Appss/Mama Sage/Mama-Sage'
+PushExitCode=128
