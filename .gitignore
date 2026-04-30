@@ -3,6 +3,7 @@ outputs/
 tmp/
 node_modules/
 tools/
+github-prepare-result.txt
 *.pyc
 __pycache__/
 .venv/
